@@ -13,9 +13,9 @@ namespace упражнение
         private readonly FileStorage fileStorage;
 
         public TodoService(FileStorage file)
-        {
+        {   fileStorage = file;
             this.storage = fileStorage.Load();
-            fileStorage = file;
+            
         }
 
         public IReadOnlyList<TodoItem> GetAll()
