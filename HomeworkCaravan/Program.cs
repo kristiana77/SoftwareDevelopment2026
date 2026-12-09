@@ -8,11 +8,17 @@ namespace HomeworkCaravan
     {
         static void Main(string[] args)
         {
+            Console.OutputEncoding = Encoding.UTF8;
+            Console.InputEncoding = Encoding.UTF8;
+
             //Стъпка 1: Създаване на обекти от класа Caravan
             Caravan caravan1 = new Caravan(1, "Family", 2, 5, true);
             Caravan caravan2 = new Caravan(2, "Mini", 1, 2, true);
-            Console.WriteLine($"Caravan ID: {caravan1.Id}, Model: {caravan1.Model}, Min Guests: {caravan1.MinGuests}, Max Guests: {caravan1.MaxGuests}, Available: {caravan1.isAvailable}");
-            Console.WriteLine($"Caravan ID: {caravan2.Id}, Model: {caravan2.Model}, Min Guests: {caravan2.MinGuests}, Max Guests: {caravan2.MaxGuests}, Available: {caravan2.isAvailable}");
+
+            //Стъпка 2: Извикване на метода PrintInfo
+            Console.WriteLine("Състояние на караваните:");
+            caravan1.PrintInfo();
+            caravan2.PrintInfo();
         }
     }
 }
