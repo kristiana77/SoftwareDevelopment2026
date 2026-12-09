@@ -19,6 +19,19 @@ namespace HomeworkCaravan
             Console.WriteLine("Състояние на караваните:");
             caravan1.PrintInfo();
             caravan2.PrintInfo();
+
+            //Стъпка 3: Проверка на броя гости
+            Console.WriteLine("Проверка на броя гости:");
+            bool c1g2 = caravan1.CanAccommodate(2);
+            Console.WriteLine($"Каравана 1 може ли да приеме 2 гости? {c1g2}");
+            bool c1g5 = caravan1.CanAccommodate(5);
+            Console.WriteLine($"Каравана 1 може ли да приеме 5 гости? {c1g5}");
+            bool c1g1 = caravan1.CanAccommodate(1);
+            Console.WriteLine($"Каравана 1 може ли да приеме 1 гост? {c1g1}");
+            bool c2g3 = caravan2.CanAccommodate(3);
+            Console.WriteLine($"Каравана 2 може ли да приеме 3 гости? {c2g3}");
+
+
         }
     }
 }
