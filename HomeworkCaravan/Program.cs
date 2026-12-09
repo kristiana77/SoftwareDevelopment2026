@@ -31,6 +31,25 @@ namespace HomeworkCaravan
             bool c2g3 = caravan2.CanAccommodate(3);
             Console.WriteLine($"Каравана 2 може ли да приеме 3 гости? {c2g3}");
 
+            //Стъпка 4: Reserve and Release
+            Console.WriteLine("Тест на Reserve и Release");
+            bool firstReserve = caravan1.Reserve();
+            Console.WriteLine($"Първо caravan1.Reserve(): {firstReserve}");
+            caravan1.PrintInfo();
+            caravan2.PrintInfo();
+
+            bool secondReserve = caravan1.Reserve();
+            Console.WriteLine($"Второ caravan1.Reserve(): {secondReserve}");
+            caravan1.PrintInfo();
+            caravan2.PrintInfo();
+
+            caravan1.Release();
+            Console.WriteLine("След caravan1.Release():");
+            caravan1.PrintInfo();
+            caravan2.PrintInfo();
+
+
+
 
         }
     }

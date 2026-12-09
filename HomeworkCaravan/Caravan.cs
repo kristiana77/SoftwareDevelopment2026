@@ -38,6 +38,21 @@ namespace HomeworkCaravan
         {
         return guests >= MinGuests && guests <= MaxGuests;
         }
-    }
 
+        //Стъпка 4: Reserve and Release
+        public bool Reserve()
+        {
+            if (isAvailable)
+            {  
+                return false;
+            }
+            isAvailable = false;
+            return true;
+        }
+
+        public void Release()
+        {
+            isAvailable = true;
+        }
+    }
 }
